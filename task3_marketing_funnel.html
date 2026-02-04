@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marketing Funnel & Conversion Analysis</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        h2 {
+            text-align: center;
+            color: #555;
+            margin-top: -10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+            margin-top: 20px;
+        }
+        th, td {
+            padding: 10px;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+        th {
+            background: #2c3e50;
+            color: white;
+        }
+        .summary {
+            background: #fff;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>📊 Marketing Funnel & Conversion Analysis</h1>
+<h2>Srinitha Sights Pvt. Ltd.</h2>
+
+<div class="summary">
+    <h3>Key Insights</h3>
+    <p><b>Total Website Visits:</b> <span id="visits"></span></p>
+    <p><b>Converted Customers:</b> <span id="customers"></span></p>
+    <p><b>Overall Conversion Rate:</b> <span id="conversionRate"></span>%</p>
+</div>
+
+<table>
+    <tr>
+        <th>Funnel Stage</th>
+        <th>Number of Users</th>
+    </tr>
+    <tr>
+        <td>Website Visits</td>
+        <td class="data">1000</td>
+    </tr>
+    <tr>
+        <td>Leads Generated</td>
+        <td class="data">600</td>
+    </tr>
+    <tr>
+        <td>Qualified Leads</td>
+        <td class="data">350</td>
+    </tr>
+    <tr>
+        <td>Trials / Demos</td>
+        <td class="data">200</td>
+    </tr>
+    <tr>
+        <td>Converted Customers</td>
+        <td class="data">120</td>
+    </tr>
+</table>
+
+<script>
+    let data = document.getElementsByClassName("data");
+
+    let visits = parseInt(data[0].innerText);
+    let customers = parseInt(data[data.length - 1].innerText);
+
+    let conversionRate = ((customers / visits) * 100).toFixed(2);
+
+    document.getElementById("visits").innerText = visits;
+    document.getElementById("customers").innerText = customers;
+    document.getElementById("conversionRate").innerText = conversionRate;
+</script>
+
+</body>
+</html>
